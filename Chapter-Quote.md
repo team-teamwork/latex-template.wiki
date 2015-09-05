@@ -1,3 +1,5 @@
+Chaptquote is a custom environment for Team Teamwork's LaTeX template.
+
 # Code
 
 ```latex
